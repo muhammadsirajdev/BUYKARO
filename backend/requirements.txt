@@ -1,0 +1,39 @@
+# FastAPI & server
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+python-multipart>=0.0.12
+
+# Database - PostgreSQL & SQLAlchemy
+sqlalchemy[asyncio]>=2.0.36
+asyncpg>=0.30.0
+psycopg2-binary>=2.9.10
+alembic>=1.14.0
+
+# Validation & settings
+pydantic>=2.10.0
+pydantic-settings>=2.6.0
+email-validator>=2.2.0
+
+# Auth - JWT & passwords
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+bcrypt>=4.0.1,<4.1
+
+# Redis 7
+redis>=5.2.0
+celery[redis]>=5.3.1
+
+# Google OAuth
+authlib>=1.3.2
+google-auth>=2.53.0
+httpx>=0.28.0
+itsdangerous>=2.2.0
+
+# Webhooks & HTTP
+aiohttp>=3.11.0
+
+# Stripe payments
+stripe>=11.0.0
+
+# Environment
+python-dotenv>=1.0.1
